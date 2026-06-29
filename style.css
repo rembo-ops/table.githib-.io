@@ -1,0 +1,53 @@
+.main {
+    background-color: rgb(48, 48, 214);
+    width:550px;
+    height:80vh;
+    margin: auto;
+    border: 2px solid black;
+    border-radius: 5px;
+    background-image: linear-gradient(rgba(168, 50, 50, 0.237) rgba(237, 174, 184, 0.177)),url(/img/pexels-neosiam-595699.jpg);
+    background-size: cover;
+}
+h1 {
+  margin-left:25%;
+}
+.circle {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(157, 224, 23);
+  border-radius:50%;
+  margin-left: 35%;
+background-image: linear-gradient(rgba(189, 189, 47, 0.329), rgba(233, 218, 218, 0.216)),url(/img/k\ dot.webp);
+background-size: cover;
+}
+audio {
+    margin-left: 25%;
+    width: 60%;
+    height: 20px;
+    margin-top: 5px;
+    margin-right: 10px;
+}
+.img {
+    width: 50px;
+
+}
+.months {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aqua;
+}
+.table {
+    background-color: rgb(190, 190, 51) ;
+    border-radius: 5px;
+
+}
+.names {
+    margin-right: 10px;
+    background-color: brown;
+    
+}
+.th {
+    background-color: rgb(187, 55, 55);
+}
+.kdot {
+    background-color: blueviolet;
+}
